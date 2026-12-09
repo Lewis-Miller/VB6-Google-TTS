@@ -1,0 +1,14 @@
+# Google Cloud credentials and local cache
+*.json
+voices.dat
+
+# Compiled binaries and IDE workspace state
+*.exe
+*.vbw
+*.log
+*.zip
+
+# Generated audio files
+*.wav
+*.mp3
+*.ogg
